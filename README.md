@@ -15,7 +15,7 @@ I build full-stack web applications, mostly with Django and Django REST Framewor
 
 ## What I do
 
-- Custom web applications, client portals and e-commerce with local and international payments
+- Custom web applications, client portals and e-commerce
 - Learning platforms and company websites
 - AI-assisted development with a structured process: tests first, independent review, and gates that check the work instead of trusting it
 
@@ -38,10 +38,8 @@ I build full-stack web applications, mostly with Django and Django REST Framewor
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-264d73?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-264d73?style=flat-square&logo=bootstrap&logoColor=white)
 
-**Payments and tooling**
+**Tooling**
 
-![Paystack](https://img.shields.io/badge/Paystack-264d73?style=flat-square)
-![Stripe](https://img.shields.io/badge/Stripe-264d73?style=flat-square&logo=stripe&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-264d73?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-264d73?style=flat-square&logo=linux&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-264d73?style=flat-square&logo=anthropic&logoColor=white)
