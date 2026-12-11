@@ -58,14 +58,6 @@ I build full-stack web applications, mostly with Django and Django REST Framewor
 - Machine learning experiments in Python
 - Embedded systems and IoT
 
-## Selected public projects
-
-| Project | Description |
-| --- | --- |
-| [cosbyFlixx-app](https://github.com/cosbyDeveloper/cosbyFlixx-app) | Movie and TV browser built with vanilla JavaScript and The Movie Database API |
-| [my_portfolio](https://github.com/cosbyDeveloper/my_portfolio) | Personal portfolio |
-| [personal-productivity-tracker](https://github.com/cosbyDeveloper/personal-productivity-tracker) | A productivity tracker built for personal use |
-
 ---
 
 <p align="center">
