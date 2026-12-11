@@ -1,73 +1,76 @@
-# 👋 Hello, I'm Godfred Awusi
+<h1 align="center">Godfred Awusi</h1>
 
-🎓 **BSc Computer Science Graduate | Software Engineer (Python, Web & ML/AI)**  
-💼 **Founder at Cosby Technologies** | Software Engineer  
-🌍 Based in **Alajo, Accra, Ghana**  
-📧 Reach me at: [awusigodfred225@gmail.com](mailto:awusigodfred225@gmail.com)  
-📱 WhatsApp: +233 54 458 8204  
-🔗 Connect with me: [LinkedIn](https://www.linkedin.com/in/godfred-awusi-dev)  
+<p align="center">
+  <strong>Software developer</strong> &nbsp;|&nbsp; Founder, <strong>Cosby Technologies</strong> &nbsp;|&nbsp; Ghana
+</p>
 
----
-
-## 🛠️ Technologies & Tools
-
-### 🌐 Web Development
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-### 🐍 Backend & Programming
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-
-### 🖥️ Frontend & Full-Stack
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-### 🎨 Design & Prototyping
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white)
-![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
+<p align="center">
+  <a href="https://www.linkedin.com/in/godfred-awusi-dev"><img src="https://img.shields.io/badge/LinkedIn-Connect-264d73?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://github.com/cosbyDeveloper"><img src="https://img.shields.io/badge/GitHub-cosbyDeveloper-1f2937?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
+</p>
 
 ---
 
-## 🌱 Currently Learning & Exploring
-- **Machine Learning & AI**: Python libraries, small ML experiments, AI integration into projects  
-- **Backend & Web Systems**: Django, Flask, building scalable architectures  
-- **Embedded Systems & IoT**: Projects like Smart Dustbin  
-- **UI/UX & Frontend**: Tailwind CSS, Bootstrap, React, Next.js
+I build full-stack web applications, mostly with Django and Django REST Framework on the backend and Next.js on the frontend. I plan before I build: clear architecture, written decisions, and documentation that lets a project be picked up cold.
+
+## What I do
+
+- Custom web applications, client portals and e-commerce with local and international payments
+- Learning platforms and company websites
+- AI-assisted development with a structured process: tests first, independent review, and gates that check the work instead of trusting it
+
+## Tech stack
+
+**Backend**
+
+![Python](https://img.shields.io/badge/Python-264d73?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-264d73?style=flat-square&logo=django&logoColor=white)
+![DRF](https://img.shields.io/badge/Django_REST_Framework-264d73?style=flat-square&logo=django&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-264d73?style=flat-square&logo=nodedotjs&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-264d73?style=flat-square&logo=mongodb&logoColor=white)
+
+**Frontend**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-264d73?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-264d73?style=flat-square&logo=javascript&logoColor=white)
+![React](https://img.shields.io/badge/React-264d73?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-264d73?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-264d73?style=flat-square&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-264d73?style=flat-square&logo=bootstrap&logoColor=white)
+
+**Payments and tooling**
+
+![Paystack](https://img.shields.io/badge/Paystack-264d73?style=flat-square)
+![Stripe](https://img.shields.io/badge/Stripe-264d73?style=flat-square&logo=stripe&logoColor=white)
+![Git](https://img.shields.io/badge/Git-264d73?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-264d73?style=flat-square&logo=linux&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-264d73?style=flat-square&logo=anthropic&logoColor=white)
+
+## How I work
+
+- **Plan first.** Multi-phase planning and full screen mockups come before build tasks.
+- **Document decisions.** Architecture decision records and project conventions are written down.
+- **Keep layers separate.** Backend and frontend are decoupled.
+- **Check, don't assume.** AI output is reviewed and tested before it is accepted.
+
+## Current focus
+
+- Building the Cosby Technologies platform
+- Refining my own frameworks for planning and adopting AI-assisted development on new and existing projects
+- Machine learning experiments in Python
+- Embedded systems and IoT
+
+## Selected public projects
+
+| Project | Description |
+| --- | --- |
+| [cosbyFlixx-app](https://github.com/cosbyDeveloper/cosbyFlixx-app) | Movie and TV browser built with vanilla JavaScript and The Movie Database API |
+| [my_portfolio](https://github.com/cosbyDeveloper/my_portfolio) | Personal portfolio |
+| [personal-productivity-tracker](https://github.com/cosbyDeveloper/personal-productivity-tracker) | A productivity tracker built for personal use |
 
 ---
 
-## 📝 Current Projects
-- **[Zeph Impact Ltd](https://zephimpact.vercel.app)**: Company website for a Ghana-based logistics company  
-- **[EverShield Supplies Online Shop](https://github.com/cosbyDeveloper/EverShield-Supplies)**: Online shop for various supplies  
-- **[Smart Waste Management System](https://github.com/cosbyDeveloper/Smart-Waste-Management-System)**: IoT-based waste solution integrating cloud data and sensors  
-- **Personal ML/AI Experiments**: Exploring Python-based ML projects and AI applications for real-world problems  
-
----
-
-## 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=cosbyDeveloper&show_icons=true&theme=radical)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=cosbyDeveloper&layout=compact&theme=radical)
-
----
-
-## 🚀 About Me
-I’m a **computer science–trained software engineer** passionate about building functional, impactful technology.  
-I combine my skills in **web development, Python, Django, and full-stack JavaScript** with an interest in **ML/AI, IoT, and software engineering research**.  
-
-Through **Cosby Technologies**, I’m building digital solutions, offering training, and experimenting with smart technologies — always learning, building, and collaborating.
-
----
-
-## 🤝 Let’s Collaborate
-I’m open to collaborations in **web development, software engineering, IoT, and AI-based projects**.  
-Reach out via email, LinkedIn, or WhatsApp — let’s create something meaningful!
+<p align="center">
+  Open to conversations about web development, software engineering, IoT and AI projects.<br>
+  Reach me on <a href="https://www.linkedin.com/in/godfred-awusi-dev">LinkedIn</a>.
+</p>
